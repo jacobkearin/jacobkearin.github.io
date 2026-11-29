@@ -1,1 +1,6 @@
 script.js
+/.bundle/
+/.jekyll-cache/
+/.jekyll-metadata
+/_site/
+/vendor/bundle/

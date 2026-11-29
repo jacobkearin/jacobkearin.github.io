@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: kearin-io
+    runtime: static
+    branch: main
+    buildCommand: bundle install && JEKYLL_ENV=production bundle exec jekyll build
+    staticPublishPath: ./_site
